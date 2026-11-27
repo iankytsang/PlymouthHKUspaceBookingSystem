@@ -64,12 +64,10 @@ public class DashboardActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 Intent intent = new Intent(DashboardActivity.this, AllroomsActivity.class);
-                if (extras != null) {
-                    String value = extras.getString("text");
-                    if (value != null) {
-                        intent.putExtra("text", value);
-                    }
-                }
+                //               key          value
+                //intent.putExtra("text", text);
+                intent.putExtra("fruit", "Apple");
+                intent.putExtra("number", 3.14);
                 startActivity(intent);
             }
         });
@@ -78,13 +76,46 @@ public class DashboardActivity extends AppCompatActivity {
             @Override
             public void onClick(View v) {
                 Intent intent = new Intent(DashboardActivity.this, AllrequestsActivity.class);
-                if (extras != null) {
-                    String value = extras.getString("text");
-                    if (value != null) {
-                        intent.putExtra("text", value);
-                    }
-                }
+                //               key          value
+                //intent.putExtra("text", text);
+                intent.putExtra("fruit", "Apple");
+                intent.putExtra("number", 3.14);
                 startActivity(intent);
+            }
+        });
+        Button allbookingsbtn = findViewById(R.id.allbookingsbtn);
+        allbookingsbtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(DashboardActivity.this, AllbookingsActivity.class);
+                //               key          value
+                //intent.putExtra("text", text);
+                intent.putExtra("fruit", "Apple");
+                intent.putExtra("number", 3.14);
+                startActivity(intent);
+            }
+        });
+        Button overviewbtn = findViewById(R.id.overviewbtn);
+        //EditText inText = findViewById(R.id.editTextText);
+
+        overviewbtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                // Explicit Intent
+//                goToSecondActivity();
+
+                //String text = inText.getText().toString();
+
+                // intent is a messaging object (exchange data)
+                //                             current activity               next activity
+                Intent intent = new Intent(DashboardActivity.this, StatusoverviewActivity.class);
+                //               key          value
+                //intent.putExtra("text", text);
+                intent.putExtra("fruit", "Apple");
+                intent.putExtra("number", 3.14);
+                startActivity(intent);
+
+
             }
         });
     }

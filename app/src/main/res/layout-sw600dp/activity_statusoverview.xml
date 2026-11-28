@@ -20,8 +20,8 @@
 
     <Button
         android:id="@+id/homebtn"
-        android:layout_width="60dp"
-        android:layout_height="60dp"
+        android:layout_width="150dp"
+        android:layout_height="100dp"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
         android:text=""
@@ -30,12 +30,12 @@
         app:layout_constraintHorizontal_bias="0.1"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.995" />
+        app:layout_constraintVertical_bias="1" />
 
     <Button
         android:id="@+id/profilebtn"
-        android:layout_width="60dp"
-        android:layout_height="60dp"
+        android:layout_width="150dp"
+        android:layout_height="100dp"
         android:text=""
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -44,12 +44,12 @@
         app:layout_constraintTop_toTopOf="parent"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
-        app:layout_constraintVertical_bias="0.995" />
+        app:layout_constraintVertical_bias="1" />
 
     <Button
         android:id="@+id/allbookingsbtn"
-        android:layout_width="60dp"
-        android:layout_height="60dp"
+        android:layout_width="150dp"
+        android:layout_height="100dp"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
         android:text=""
@@ -58,5 +58,5 @@
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.995" />
+        app:layout_constraintVertical_bias="1" />
 </androidx.constraintlayout.widget.ConstraintLayout>

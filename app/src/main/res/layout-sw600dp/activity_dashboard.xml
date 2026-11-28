@@ -32,8 +32,8 @@
 
     <Button
         android:id="@+id/profilebtn"
-        android:layout_width="60dp"
-        android:layout_height="60dp"
+        android:layout_width="150dp"
+        android:layout_height="100dp"
         android:text=""
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
@@ -42,11 +42,11 @@
         app:layout_constraintTop_toTopOf="parent"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
-        app:layout_constraintVertical_bias="0.995" />
+        app:layout_constraintVertical_bias="1" />
 
     <Button
         android:id="@+id/allroomsbtn"
-        android:layout_width="336dp"
+        android:layout_width="700dp"
         android:layout_height="80dp"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
@@ -60,7 +60,7 @@
 
     <Button
         android:id="@+id/allrequestsbtn"
-        android:layout_width="336dp"
+        android:layout_width="700dp"
         android:layout_height="80dp"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
@@ -74,7 +74,7 @@
 
     <Button
         android:id="@+id/allbookingsbtn"
-        android:layout_width="336dp"
+        android:layout_width="700dp"
         android:layout_height="80dp"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
@@ -88,7 +88,7 @@
 
     <Button
         android:id="@+id/overviewbtn"
-        android:layout_width="336dp"
+        android:layout_width="700dp"
         android:layout_height="80dp"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
@@ -102,8 +102,8 @@
 
     <Button
         android:id="@+id/allbookingsbtn2"
-        android:layout_width="60dp"
-        android:layout_height="60dp"
+        android:layout_width="150dp"
+        android:layout_height="100dp"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
         android:text=""
@@ -112,10 +112,10 @@
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.995" />
+        app:layout_constraintVertical_bias="1" />
     <Button
         android:id="@+id/allroomsbtn2"
-        android:layout_width="336dp"
+        android:layout_width="700dp"
         android:layout_height="80dp"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"

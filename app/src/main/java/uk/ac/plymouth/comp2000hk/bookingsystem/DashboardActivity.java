@@ -118,6 +118,18 @@ public class DashboardActivity extends AppCompatActivity {
 
             }
         });
+        Button allroomsbtn2 = findViewById(R.id.allroomsbtn2);
+        allroomsbtn2.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                Intent intent = new Intent(DashboardActivity.this, AllroomsActivity.class);
+                //               key          value
+                //intent.putExtra("text", text);
+                intent.putExtra("fruit", "Apple");
+                intent.putExtra("number", 3.14);
+                startActivity(intent);
+            }
+        });
         Button allbookingsbtn2 = findViewById(R.id.allbookingsbtn2);
         //EditText inText = findViewById(R.id.editTextText);
 

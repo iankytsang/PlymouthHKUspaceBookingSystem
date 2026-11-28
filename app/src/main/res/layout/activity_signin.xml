@@ -20,7 +20,7 @@
 
     <EditText
         android:id="@+id/editTextText"
-        android:layout_width="330dp"
+        android:layout_width="280dp"
         android:layout_height="48dp"
         android:hint="Username"
         android:inputType="text"
@@ -30,11 +30,11 @@
         app:layout_constraintTop_toTopOf="parent"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
-        app:layout_constraintVertical_bias="0.215" />
+        app:layout_constraintVertical_bias="0.218" />
 
     <EditText
         android:id="@+id/editTextText3"
-        android:layout_width="330dp"
+        android:layout_width="280dp"
         android:layout_height="48dp"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
@@ -51,7 +51,7 @@
         android:layout_width="120dp"
         android:layout_height="20dp"
         android:layout_marginTop="358dp"
-        android:text="Go To Google"
+        android:text="Forgot Password"
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
         app:layout_constraintEnd_toEndOf="parent"

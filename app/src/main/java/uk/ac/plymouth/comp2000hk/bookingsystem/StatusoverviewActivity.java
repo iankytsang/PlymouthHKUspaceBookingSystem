@@ -1,6 +1,9 @@
 package uk.ac.plymouth.comp2000hk.bookingsystem;
 
+import android.content.Intent;
 import android.os.Bundle;
+import android.view.View;
+import android.widget.Button;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
@@ -19,6 +22,29 @@ public class StatusoverviewActivity extends AppCompatActivity {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
             v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
             return insets;
+        });
+        Button homebtn = findViewById(R.id.homebtn);
+        //EditText inText = findViewById(R.id.editTextText);
+
+        homebtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                // Explicit Intent
+//                goToSecondActivity();
+
+                //String text = inText.getText().toString();
+
+                // intent is a messaging object (exchange data)
+                //                             current activity               next activity
+                Intent intent = new Intent(StatusoverviewActivity.this, DashboardActivity.class);
+                //               key          value
+                //intent.putExtra("text", text);
+                intent.putExtra("fruit", "Apple");
+                intent.putExtra("number", 3.14);
+                startActivity(intent);
+
+
+            }
         });
 
     }

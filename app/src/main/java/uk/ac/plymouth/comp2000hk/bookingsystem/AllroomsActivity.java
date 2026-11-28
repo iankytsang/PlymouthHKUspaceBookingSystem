@@ -47,6 +47,29 @@ public class AllroomsActivity extends AppCompatActivity {
 
             }
         });
+        Button homebtn = findViewById(R.id.homebtn);
+        //EditText inText = findViewById(R.id.editTextText);
+
+        homebtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                // Explicit Intent
+//                goToSecondActivity();
+
+                //String text = inText.getText().toString();
+
+                // intent is a messaging object (exchange data)
+                //                             current activity               next activity
+                Intent intent = new Intent(AllroomsActivity.this, DashboardActivity.class);
+                //               key          value
+                //intent.putExtra("text", text);
+                intent.putExtra("fruit", "Apple");
+                intent.putExtra("number", 3.14);
+                startActivity(intent);
+
+
+            }
+        });
     }
 
 }

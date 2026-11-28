@@ -46,6 +46,13 @@ public class BookingdetailsActivity extends AppCompatActivity {
 
             }
         });
+        Button bkbtn = findViewById(R.id.bkbtn);
+        bkbtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
         Button homebtn = findViewById(R.id.homebtn);
         //EditText inText = findViewById(R.id.editTextText);
 

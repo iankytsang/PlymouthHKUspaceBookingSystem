@@ -69,6 +69,13 @@ public class BookingcancelledActivity extends AppCompatActivity {
 
             }
         });
+        Button bkbtn = findViewById(R.id.bkbtn);
+        bkbtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
         Button profilebtn = findViewById(R.id.profilebtn);
         //EditText inText = findViewById(R.id.editTextText);
 

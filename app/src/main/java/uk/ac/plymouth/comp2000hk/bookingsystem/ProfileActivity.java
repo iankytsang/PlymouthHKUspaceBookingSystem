@@ -47,6 +47,13 @@ public class ProfileActivity extends AppCompatActivity {
 
             }
         });
+        Button bkbtn = findViewById(R.id.bkbtn);
+        bkbtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
         Button allbookingsbtn = findViewById(R.id.allbookingsbtn);
         //EditText inText = findViewById(R.id.editTextText);
 

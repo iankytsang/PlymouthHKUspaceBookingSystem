@@ -71,6 +71,13 @@ public class DashboardActivity extends AppCompatActivity {
                 startActivity(intent);
             }
         });
+        Button bkbtn = findViewById(R.id.bkbtn);
+        bkbtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                finish();
+            }
+        });
         Button allrequestsbtn = findViewById(R.id.allrequestsbtn);
         allrequestsbtn.setOnClickListener(new View.OnClickListener() {
             @Override

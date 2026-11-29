@@ -97,6 +97,27 @@ public class StatusoverviewActivity extends AppCompatActivity {
             }
 
         });
+        Button bookroombtn = findViewById(R.id.bookroombtn);
+        //EditText inText = findViewById(R.id.editTextText);
 
+        bookroombtn.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                // Explicit Intent
+//              // goToSecondActivity();
+
+                //String text = inText.getText().toString();
+
+                // intent is a messaging object (exchange data)
+                //                             current activity               next activity
+                Intent intent = new Intent(StatusoverviewActivity.this, CreatenewbookingActivity.class);
+                //               key          value
+                //intent.putExtra("text", text);
+                intent.putExtra("fruit", "Apple");
+                intent.putExtra("number", 3.14);
+                startActivity(intent);
+            }
+
+        });
     }
 }

@@ -57,26 +57,26 @@
         app:layout_constraintVertical_bias="1" />
 
     <Button
-        android:id="@+id/allroomsbtn"
+        android:id="@+id/overviewbtn"
         android:layout_width="700dp"
         android:layout_height="80dp"
+        android:text=""
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
-        android:text=""
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.27" />
+        app:layout_constraintVertical_bias="0.28" />
 
     <Button
         android:id="@+id/allrequestsbtn"
         android:layout_width="700dp"
         android:layout_height="80dp"
+        android:text=""
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
-        android:text=""
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
@@ -88,29 +88,15 @@
         android:id="@+id/allbookingsbtn"
         android:layout_width="700dp"
         android:layout_height="80dp"
+        android:text=""
         android:background="@android:color/transparent"
         android:backgroundTint="@android:color/transparent"
-        android:text=""
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintHorizontal_bias="0.5"
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.53" />
-
-    <Button
-        android:id="@+id/overviewbtn"
-        android:layout_width="700dp"
-        android:layout_height="80dp"
-        android:background="@android:color/transparent"
-        android:backgroundTint="@android:color/transparent"
-        android:text=""
-        app:layout_constraintBottom_toBottomOf="parent"
-        app:layout_constraintEnd_toEndOf="parent"
-        app:layout_constraintHorizontal_bias="0.5"
-        app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent"
-        app:layout_constraintVertical_bias="0.66" />
+        app:layout_constraintVertical_bias="0.52" />
 
     <Button
         android:id="@+id/allbookingsbtn2"

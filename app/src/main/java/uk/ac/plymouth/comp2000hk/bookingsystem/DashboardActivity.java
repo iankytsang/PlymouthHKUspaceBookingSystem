@@ -59,18 +59,6 @@ public class DashboardActivity extends AppCompatActivity {
             float number = extras.getFloat("number");
             textView.setText("Welcome, " + value);
         }
-        Button allroomsbtn = findViewById(R.id.allroomsbtn);
-        allroomsbtn.setOnClickListener(new View.OnClickListener() {
-            @Override
-            public void onClick(View v) {
-                Intent intent = new Intent(DashboardActivity.this, AllroomsActivity.class);
-                //               key          value
-                //intent.putExtra("text", text);
-                intent.putExtra("fruit", "Apple");
-                intent.putExtra("number", 3.14);
-                startActivity(intent);
-            }
-        });
         Button bkbtn = findViewById(R.id.bkbtn);
         bkbtn.setOnClickListener(new View.OnClickListener() {
             @Override
